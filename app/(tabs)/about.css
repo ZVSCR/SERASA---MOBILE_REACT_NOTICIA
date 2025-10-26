@@ -1,0 +1,40 @@
+/* Versão minimalista */
+.about-simple {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.dark .about-simple {
+  background-color: #121212;
+}
+
+.about-simple-content {
+  max-width: 320px;
+  text-align: center;
+}
+
+.about-simple-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.dark .about-simple-title {
+  color: #ffffff;
+}
+
+.about-simple-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.dark .about-simple-text {
+  color: #ccc;
+}
